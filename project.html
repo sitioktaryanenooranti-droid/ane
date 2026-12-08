@@ -1,0 +1,300 @@
+<
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Learning Space</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff9e9;
+    color: #51431d;
+}
+
+/* HEADER */
+.header {
+    background: #f5d66e;
+    padding: 35px 8%;
+    border-radius: 0 0 45px 45px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #574414;
+}
+
+.header p {
+    margin-bottom: 0;
+    color: #725c20;
+}
+
+/* LAYOUT UTAMA */
+.main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* FORM */
+.form-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #e9dfc4;
+}
+
+h2 {
+    color: #a77d13;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e8d9a8;
+    border-radius: 8px;
+    background: #fffdf7;
+    font-size: 14px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #e6bb37;
+}
+
+.upload-area {
+    padding: 18px;
+    border: 2px dashed #e4c45e;
+    background: #fffbeb;
+    border-radius: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #e9bd38;
+    color: #51400c;
+    border: none;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #d9aa20;
+}
+
+/* DAFTAR KARYA */
+.result-section {
+    background: #fff1bd;
+    padding: 25px;
+    border-radius: 18px;
+    min-height: 300px;
+}
+
+.result-section h2 {
+    color: #8e6a10;
+}
+
+.card {
+    background: white;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border-bottom: 4px solid #edc64d;
+    box-shadow: 0 3px 8px #e9dfc4;
+}
+
+.badge {
+    display: inline-block;
+    background: #fff0b5;
+    color: #8c6810;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.meta-info {
+    font-size: 13px;
+    color: #927c47;
+    margin: 8px 0;
+}
+
+.card p {
+    line-height: 1.5;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.empty-text {
+    text-align: center;
+    color: #9b8956;
+    padding: 35px 10px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 700px) {
+    .main {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        padding: 28px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <h1>My Learning Space ☀</h1>
+    <p>Tempat menyimpan dan menampilkan hasil belajarmu.</p>
+</header>
+
+<main class="main">
+
+    <!-- BAGIAN FORM -->
+    <section class="form-card">
+        <h2>✏️ Upload Karya</h2>
+        <p>Lengkapi informasi hasil belajarmu.</p>
+
+        <form id="formBelajar">
+
+            <div class="form-group">
+                <label>Nama Murid</label>
+                <input type="text" id="nama"
+                placeholder="Nama lengkap" required>
+            </div>
+
+            <div class="form-group">
+                <label>Kelas</label>
+                <input type="text" id="kelas"
+                placeholder="Contoh: X PPLG 3" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mata Pelajaran</label>
+                <select id="mapel" required>
+                    <option value="">Pilih mata pelajaran</option>
+                    <option value="PIPAS">PIPAS</option>
+                    <option value="PP (Pancasila)">PP (Pancasila)</option>
+                    <option value="Sejarah">Sejarah</option>
+                    <option value="PASP (Agama)">PASP (Agama)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Judul Tugas</label>
+                <input type="text" id="judul"
+                placeholder="Masukkan judul tugas" required>
+            </div>
+
+            <div class="form-group">
+                <label>Catatan Belajar</label>
+                <textarea id="catatan"
+                placeholder="Tuliskan hasil pemahamanmu..."
+                required></textarea>
+            </div>
+
+            <div class="form-group upload-area">
+                <label>📁 Unggah Berkas / Foto</label>
+                <input type="file" id="berkas">
+            </div>
+
+            <button type="button" onclick="tambahKarya()">
+                + Simpan Hasil Belajar
+            </button>
+
+        </form>
+    </section>
+
+    <!-- BAGIAN HASIL -->
+    <section class="result-section">
+        <h2>📚 Hasil Belajar</h2>
+        <p>Kumpulan tugas dan catatan yang sudah disimpan.</p>
+
+        <div id="daftarKarya">
+            <div class="empty-text">
+                ✨ Belum ada hasil belajar.<br>
+                Yuk, mulai unggah karyamu!
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script>
+function tambahKarya() {
+
+    const nama = document.getElementById('nama').value;
+    const kelas = document.getElementById('kelas').value;
+    const mapel = document.getElementById('mapel').value;
+    const judul = document.getElementById('judul').value;
+    const catatan = document.getElementById('catatan').value;
+
+    if(!nama || !kelas || !mapel || !judul || !catatan) {
+        alert('Mohon lengkapi semua kolom terlebih dahulu!');
+        return;
+    }
+
+    const daftarKarya = document.getElementById('daftarKarya');
+
+    const card = document.createElement('div');
+    card.className = 'card';
+
+    card.innerHTML = `
+        <span class="badge">${mapel}</span>
+        <h3>${judul}</h3>
+        <div class="meta-info">
+            Oleh: ${nama} | Kelas: ${kelas}
+        </div>
+        <p>${catatan}</p>
+    `;
+
+    if(daftarKarya.querySelector('.empty-text')) {
+        daftarKarya.innerHTML = '';
+    }
+
+    daftarKarya.prepend(card);
+
+    document.getElementById('formBelajar').reset();
+
+    alert('Hasil belajar berhasil ditambahkan!');
+}
+</script>
+
+</body>
+</html>>
+

@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>My Learning Space ☀</h1>
+    <p>Data Projek Pengelolaan Sampah SMK Wikrama Bogor</p>
+</header>
+
+<nav class="nav">
+    <button class="active" onclick="bukaHalaman('mtk', this)">MTK</button>
+    <button onclick="bukaHalaman('sejarah', this)">Sejarah</button>
+    <button onclick="bukaHalaman('pipas', this)">PIPAS</button>
+    <button onclick="bukaHalaman('pabp', this)">PABP</button>
+</nav>
+
+<main class="container">
+
+    <!-- MATEMATIKA -->
+    <section id="mtk" class="section active">
+
+        <h2>📊 Data Statistik Sampah</h2>
+
+        <div class="card">
+            <h3>Pengolahan Data Sampah</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Statistik</th>
+                            <th>Plastik</th>
+                            <th>Organik</th>
+                            <th>Daun</th>
+                            <th>Kertas</th>
+                            <th>Residu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Total</td><td>39 kg</td><td>219,24 kg</td><td>72,7 kg</td><td>100,3 kg</td><td>296 kg</td></tr>
+                        <tr><td>Persentase</td><td>5,36%</td><td>30,15%</td><td>10%</td><td>13,79%</td><td>40,70%</td></tr>
+                        <tr><td>Rata-rata</td><td>1,30 kg</td><td>7,31 kg</td><td>2,42 kg</td><td>3,34 kg</td><td>9,87 kg</td></tr>
+                        <tr><td>Median</td><td>1 kg</td><td>7,05 kg</td><td>0 kg</td><td>1,30 kg</td><td>8,85 kg</td></tr>
+                        <tr><td>Modus</td><td>1 kg</td><td>4,5 kg</td><td>0 kg</td><td>0,9 / 1,3 kg</td><td>7 kg</td></tr>
+                        <tr><td>Minimum</td><td>0,3 kg</td><td>0 kg</td><td>0 kg</td><td>0,3 kg</td><td>4,2 kg</td></tr>
+                        <tr><td>Maksimum</td><td>5 kg</td><td>19,8 kg</td><td>11,8 kg</td><td>18,8 kg</td><td>21,7 kg</td></tr>
+                        <tr><td>Jangkauan</td><td>4,7 kg</td><td>19,8 kg</td><td>11,8 kg</td><td>18,5 kg</td><td>17,5 kg</td></tr>
+                        <tr><td>IQR</td><td>0,8 kg</td><td>4,5 kg</td><td>2,5 kg</td><td>2,1 kg</td><td>5,5 kg</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SEJARAH -->
+    <section id="sejarah" class="section">
+        <h2>📖 Sejarah</h2>
+        <div class="history-card">
+            <h3>Materi Sejarah</h3>
+            <h4>Kjokkenmoddinger</h4>
+
+            <p><strong>Kjokkenmoddinger</strong> adalah tumpukan sampah dapur manusia purba yang terdiri atas kulit kerang dan siput. Sampah-sampah tersebut menumpuk selama bertahun-tahun sehingga membentuk bukit atau gundukan kecil.</p>
+
+            <div class="history-info">
+                <h5>Asal Istilah</h5>
+                <p>Istilah <em>Kjokkenmoddinger</em> berasal dari bahasa Denmark:</p>
+                <ul>
+                    <li><strong>Kjokken</strong> berarti dapur.</li>
+                    <li><strong>Modding</strong> berarti sampah.</li>
+                </ul>
+
+                <h5>Periode dan Peninggalan</h5>
+                <p>Kjokkenmoddinger merupakan salah satu peninggalan manusia purba pada zaman Mesolitikum. Bukti ini dapat ditemukan di sepanjang wilayah pesisir dan menjadi tanda bahwa manusia pada masa itu memanfaatkan hasil laut sebagai bahan makanan.</p>
+
+                <h5>Manfaat bagi Sejarah</h5>
+                <p>Peninggalan ini memberikan informasi mengenai kehidupan manusia pada masa lalu, terutama cara mencari makanan, memanfaatkan sumber daya alam laut, dan kebiasaan sehari-hari. Selain sebagai sumber pembelajaran sejarah, Kjokkenmoddinger juga mengingatkan kita tentang pentingnya menjaga lingkungan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIPAS -->
+    <section id="pipas" class="section">
+
+        <h2>♻️ Data Pengelolaan Sampah</h2>
+
+        <div class="card">
+            <h3>Data Sampah Harian</h3>
+            <p>Periode MEB 3–9 Tahun Pelajaran 2026/2027</p>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>Hari</th>
+                            <th>Tanggal</th>
+                            <th>Plastik</th>
+                            <th>Organik</th>
+                            <th>Daun</th>
+                            <th>Kertas</th>
+                            <th>Residu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Selasa</td><td>18 Agustus</td><td>4</td><td>1,2</td><td>8,8</td><td>18</td><td>18</td></tr>
+                        <tr><td>2</td><td>Rabu</td><td>19 Agustus</td><td>5</td><td>0</td><td>0</td><td>18,8</td><td>8,8</td></tr>
+                        <tr><td>3</td><td>Kamis</td><td>20 Agustus</td><td>1</td><td>19,8</td><td>9,8</td><td>8,2</td><td>8,2</td></tr>
+                        <tr><td>4</td><td>Jumat</td><td>21 Agustus</td><td>1</td><td>4</td><td>11,8</td><td>8,3</td><td>8,3</td></tr>
+                        <tr><td>5</td><td>Rabu</td><td>26 Agustus</td><td>2,1</td><td>8,3</td><td>8</td><td>1,9</td><td>11,9</td></tr>
+                        <tr><td>6</td><td>Kamis</td><td>27 Agustus</td><td>1,2</td><td>4,5</td><td>8</td><td>1,5</td><td>14</td></tr>
+                        <tr><td>7</td><td>Jumat</td><td>28 Agustus</td><td>0,6</td><td>6,7</td><td>0</td><td>1,5</td><td>9</td></tr>
+                        <tr><td>8</td><td>Senin</td><td>31 Agustus</td><td>2</td><td>7,8</td><td>6,5</td><td>3,5</td><td>12,2</td></tr>
+                        <tr><td>9</td><td>Selasa</td><td>1 September</td><td>1</td><td>7,3</td><td>5,8</td><td>0,3</td><td>11</td></tr>
+                        <tr><td>10</td><td>Rabu</td><td>2 September</td><td>0,6</td><td>7,8</td><td>0</td><td>0,4</td><td>9,4</td></tr>
+                        <tr><td>11</td><td>Kamis</td><td>3 September</td><td>0,6</td><td>0,64</td><td>0,5</td><td>1</td><td>8,9</td></tr>
+                        <tr><td>12</td><td>Jumat</td><td>4 September</td><td>0,6</td><td>12</td><td>1,5</td><td>0,9</td><td>8,5</td></tr>
+                        <tr><td>13</td><td>Rabu</td><td>9 September</td><td>3</td><td>9,8</td><td>7</td><td>4,2</td><td>21,7</td></tr>
+                        <tr><td>14</td><td>Kamis</td><td>10 September</td><td>0,5</td><td>4,5</td><td>5</td><td>1,3</td><td>7,5</td></tr>
+                        <tr><td>15</td><td>Jumat</td><td>11 September</td><td>1,5</td><td>4,3</td><td>0</td><td>5,5</td><td>10</td></tr>
+                        <tr><td>16</td><td>Senin</td><td>14 September</td><td>2,2</td><td>10,2</td><td>0</td><td>0,9</td><td>6,4</td></tr>
+                        <tr><td>17</td><td>Selasa</td><td>15 September</td><td>0,5</td><td>4,5</td><td>0</td><td>0,5</td><td>7</td></tr>
+                        <tr><td>18</td><td>Rabu</td><td>16 September</td><td>0,7</td><td>5,5</td><td>0</td><td>0,9</td><td>6,5</td></tr>
+                        <tr><td>19</td><td>Kamis</td><td>17 September</td><td>1</td><td>17</td><td>0</td><td>1,3</td><td>14,8</td></tr>
+                        <tr><td>20</td><td>Jumat</td><td>18 September</td><td>0,7</td><td>8,5</td><td>0</td><td>1</td><td>8,1</td></tr>
+                        <tr><td>21</td><td>Senin</td><td>21 September</td><td>1,7</td><td>14,5</td><td>0</td><td>1,3</td><td>13,6</td></tr>
+                        <tr><td>22</td><td>Selasa</td><td>22 September</td><td>0,3</td><td>3</td><td>0</td><td>2,2</td><td>5,2</td></tr>
+                        <tr><td>23</td><td>Rabu</td><td>23 September</td><td>0,3</td><td>6,8</td><td>0</td><td>0,5</td><td>5,4</td></tr>
+                        <tr><td>24</td><td>Kamis</td><td>24 September</td><td>0,9</td><td>9</td><td>0</td><td>1</td><td>8,3</td></tr>
+                        <tr><td>25</td><td>Jumat</td><td>25 September</td><td>1</td><td>7,9</td><td>0</td><td>1,5</td><td>9,2</td></tr>
+                        <tr><td>26</td><td>Senin</td><td>28 September</td><td>1,5</td><td>5,4</td><td>0</td><td>1,3</td><td>7</td></tr>
+                        <tr><td>27</td><td>Selasa</td><td>29 September</td><td>1</td><td>6</td><td>0</td><td>1,2</td><td>13,9</td></tr>
+                        <tr><td>28</td><td>Rabu</td><td>30 September</td><td>0,6</td><td>6,8</td><td>0</td><td>8,5</td><td>7</td></tr>
+                        <tr><td>29</td><td>Kamis</td><td>1 Oktober</td><td>1,6</td><td>7,5</td><td>0</td><td>2</td><td>12</td></tr>
+                        <tr><td>30</td><td>Jumat</td><td>2 Oktober</td><td>0,3</td><td>8</td><td>0</td><td>0,9</td><td>4,2</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th colspan="3">TOTAL</th>
+                            <th>39 kg</th>
+                            <th>219,24 kg</th>
+                            <th>72,7 kg</th>
+                            <th>100,3 kg</th>
+                            <th>296 kg</th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <p class="note">Seluruh berat sampah menggunakan satuan kilogram (kg).</p>
+        </div>
+
+        <div class="card">
+            <h3>Persentase Jenis Sampah</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Jenis Sampah</th>
+                        <th>Total</th>
+                        <th>Persentase</th>
+                    </tr>
+                    <tr><td>Plastik</td><td>39 kg</td><td>5,36%</td></tr>
+                    <tr><td>Organik</td><td>219,24 kg</td><td>30,15%</td></tr>
+                    <tr><td>Daun</td><td>72,7 kg</td><td>10%</td></tr>
+                    <tr><td>Kertas</td><td>100,3 kg</td><td>13,79%</td></tr>
+                    <tr><td>Residu</td><td>296 kg</td><td>40,70%</td></tr>
+                    <tr><th>Total</th><th>727,24 kg</th><th>100%</th></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Kesesuaian Sampah dengan Tempat Sampah</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Tempat Sampah</th>
+                        <th>Sesuai</th>
+                        <th>Tidak Sesuai</th>
+                        <th>Persentase Sesuai</th>
+                    </tr>
+                    <tr><td>Organik (Hijau)</td><td>12</td><td>14</td><td>46,2%</td></tr>
+                    <tr><td>An-organik (Pink)</td><td>22</td><td>5</td><td>81,5%</td></tr>
+                    <tr><td>Residu (Kuning)</td><td>17</td><td>7</td><td>70,8%</td></tr>
+                    <tr><td>Sisa Makanan (Merah)</td><td>0</td><td>0</td><td>0%</td></tr>
+                </table>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PABP -->
+    <section id="pabp" class="section">
+        <h2>🕌 PABP</h2>
+        <div class="religion-card">
+            <h3>Materi Kebersihan dalam Islam</h3>
+
+            <div class="quran-quote">
+                <p lang="ar" dir="rtl">التَّطْهُورُ شَطْرُ الإِيمَانِ</p>
+                <p><strong>“Kesucian (kebersihan) adalah setengah dari iman.”</strong><br>(HR. Muslim no. 223)</p>
+            </div>
+
+            <div class="religion-info">
+                <h4>Makna Kebersihan</h4>
+                <p>Kebersihan dalam Islam mencakup kebersihan lahir dan batin. Kebersihan lahir meliputi kebersihan badan, pakaian, tempat ibadah, serta lingkungan. Sementara itu, kebersihan batin berarti menjaga hati dari sikap buruk dan niat buruk.</p>
+
+                <h4>Bentuk Kebersihan dalam Kehidupan Sehari-hari</h4>
+                <ul>
+                    <li>Mandi secara teratur dan menjaga kebersihan diri.</li>
+                    <li>Memakai pakaian yang bersih dan rapi.</li>
+                    <li>Mencuci tangan sebelum makan dan sesudah melakukan kegiatan.</li>
+                    <li>Membersihkan sampah dan membuangnya pada tempat yang telah disediakan.</li>
+                    <li>Memilah sampah sesuai jenisnya agar mudah diolah kembali.</li>
+                    <li>Menjaga kebersihan masjid dan tempat umum.</li>
+                </ul>
+
+                <h4>Kebersihan Lingkungan dan Pengelolaan Sampah</h4>
+                <p>Lingkungan yang bersih membantu mencegah penyakit dan menciptakan suasana yang sehat serta nyaman. Sikap peduli terhadap kebersihan dapat diwujudkan dengan mengurangi sampah, mendaur ulang barang yang masih dapat digunakan, dan tidak membuang sampah sembarangan.</p>
+
+                <h4>Penerapan dalam Proyek Pengelolaan Sampah</h4>
+                <p>Dalam kegiatan pengelolaan sampah di sekolah, setiap siswa dapat berperan dengan membuang sampah pada tempat yang sesuai, memilah sampah organik dan anorganik, serta mengurangi penggunaan plastik sekali pakai. Tindakan sederhana tersebut merupakan bentuk menjaga kebersihan sekaligus ibadah yang mendatangkan manfaat bagi diri sendiri dan lingkungan.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 My Learning Space ☀</p>
+    <p>Projek Pengelolaan Sampah SMK Wikrama Bogor</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
